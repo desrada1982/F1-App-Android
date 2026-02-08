@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">MyFormulaOneTeam</string>
+
+    <string name="F1_teamName">Nama Tim F1</string>
+    <string name="description">Deskripsi</string>
+    <string name="list">List</string>
+    <string name="grid">Grid</string>
+
+    <string-array name="F1_teams">
+        <item>Mercedes-AMG Petronas F1 Team</item>
+        <item>Oracle Red Bull Racing</item>
+        <item>Scuderia Ferrari HP</item>
+        <item>McLaren F1 Team</item>
+        <item>BWT Alpine F1 Team</item>
+        <item>Aston Martin Aramco F1 Team</item>
+        <item>Atlassian Williams Racing</item>
+        <item>Visa Cash App Racing Bulls</item>
+        <item>MoneyGram Haas F1 Team</item>
+        <item>Stake F1 Team Kick Sauber</item>
+    </string-array>
+
+    <string-array name="Driver1">
+        <item>George Russel</item>
+        <item>Max Verstappen</item>
+        <item>Charles Leclerc</item>
+        <item>Lando Norris</item>
+        <item>Piere Gasly</item>
+        <item>Lance Stroll</item>
+        <item>Alex Albon</item>
+        <item>Liam Lawson</item>
+        <item>Esteban Ocon</item>
+        <item>Nico Hulkenberg</item>
+    </string-array>
+
+    <string-array name="Driver2">
+        <item>Kimi Antonelli</item>
+        <item>Yuki Tsunoda</item>
+        <item>Lewis Hamilton</item>
+        <item>Oscar Piastri</item>
+        <item>Franco Colapinto</item>
+        <item>Fernando Alonso</item>
+        <item>Carlos Sainz</item>
+        <item>isack Hadjar</item>
+        <item>Oliver Bearman</item>
+        <item>Gabriel bortoleto</item>
+    </string-array>
+
+    <string-array name="F1team_longDesc">
+        <item>Kembali sebagai tim pabrikan penuh pada 2010 setelah membeli tim Brawn GP. Mercedes mencatatkan rekor sejarah dengan memenangkan 8 gelar konstruktor berturut-turut (2014-2021). Dikenal dengan julukan Silver Arrows. Mereka adalah standar emas untuk efisiensi organisasi dan keunggulan mesin (power unit). Kehilangan Lewis Hamilton pada 2025 menjadi titik balik besar, di mana mereka kini memfokuskan masa depan pada talenta muda seperti Andrea Kimi Antonelli.</item>
+        <item>Lahir dari pembelian tim Jaguar Racing oleh perusahaan minuman energi Red Bull pada akhir 2004. Red Bull mengubah wajah F1 dengan pendekatan yang lebih muda dan agresif. Terkenal karena inovasi aerodinamika (di bawah tangan dingin desainer Adrian Newey) dan strategi balap yang sangat berani.Mereka telah melewati dua era dominasi besar: era Sebastian Vettel (2010-2013) dan era Max Verstappen (2021-sekarang).</item>
+        <item>Tim tertua dan paling sukses dalam sejarah F1, didirikan oleh Enzo Ferrari. Ferrari adalah satu-satunya tim yang berkompetisi di setiap musim sejak kejuaraan dunia dimulai pada tahun 1950. Dikenal dengan warna merah ikonik (Rosso Corsa) dan lambang kuda jingkrak (Prancing Horse). Bagi penggemar setianya yang disebut Tifosi, Ferrari lebih dari sekadar tim; ia adalah agama otomotif. Mulai 2025, Ferrari mencetak sejarah besar dengan mendatangkan Lewis Hamilton untuk bermitra dengan Charles Leclerc, menciptakan salah satu duet pembalap terkuat sepanjang masa.</item>
+        <item>Didirikan oleh Bruce McLaren pada tahun 1963. Tim ini mencapai masa keemasan di era 80-an dan 90-an bersama Ayrton Senna dan Alain Prost.Identik dengan warna Papaya Orange. Setelah sempat mengalami masa sulit di era mesin Honda (2015-2017), McLaren berhasil bangkit menjadi penantang juara dunia kembali. Fokus pada pengembangan teknis yang progresif dan manajemen tim yang solid di bawah Zak Brown dan Andrea Stella.</item>
+        <item>Merupakan tim pabrikan milik grup Renault. Tim ini memiliki sejarah panjang dengan nama Benetton dan Renault (tempat Fernando Alonso meraih dua gelarnya). Representasi kebanggaan Prancis di F1. Mereka seringkali mengalami fluktuasi manajemen, namun tetap menjadi salah satu produsen mesin mandiri di grid. Sedang dalam masa restrukturisasi besar untuk mencoba mematahkan kutukan sebagai "tim papan tengah abadi".</item>
+        <item>Tim ini memiliki banyak wajah di masa lalu (sebelumnya Jordan, Force India, dan Racing Point) sebelum dibeli oleh miliarder Lawrence Stroll. Menggunakan warna British Racing Green. Tim ini memiliki ambisi besar untuk menjadi tim papan atas dengan membangun markas teknologi baru yang canggih di Silverstone.Dengan bergabungnya Adrian Newey pada 2025, mereka diprediksi akan menjadi kekuatan dominan baru di tahun-tahun mendatang.</item>
+        <item>TSalah satu tim "keluarga" terakhir yang sangat sukses di era 80-an dan 90-an di bawah kepemimpinan Sir Frank Williams.Simbol kegigihan Inggris. Meskipun sempat terpuruk ke dasar klasemen selama beberapa tahun, di bawah kepemilikan Dorilton Capital, mereka mulai melakukan investasi besar-besaran untuk kembali ke depan. Kehadiran Carlos Sainz Jr. pada 2025 adalah pernyataan tegas bahwa Williams ingin serius bersaing di papan tengah ke atas.</item>
+        <item>Sebelumnya dikenal sebagai Minardi, kemudian Toro Rosso, dan AlphaTauri. Ini adalah tim "adik" dari Red Bull Racing. Bertujuan untuk menyaring bakat-bakat muda dari program junior Red Bull sebelum dipromosikan ke tim utama.Meskipun berfungsi sebagai tim pengembang, mereka memiliki fasilitas mandiri di Faenza, Italia, dan seringkali mampu mengejutkan tim-tim besar.</item>
+        <item>Tim termuda di grid, bergabung pada 2016, dan merupakan satu-satunya tim asal Amerika Serikat. Model bisnis unik dengan membeli sebanyak mungkin komponen yang diizinkan dari Ferrari. Haas dikenal sebagai tim dengan anggaran paling efisien namun mampu bersaing ketat. 2025 menjadi tahun pembaruan total bagi Haas dengan susunan pembalap yang sepenuhnya baru.</item>
+        <item>Tim asal Swiss yang didirikan oleh Peter Sauber. Mereka pernah bekerja sama dengan BMW di masa lalu. Dikenal sebagai tim yang solid dan sangat handal dalam urusan teknis meskipun dengan sumber daya yang lebih terbatas dibanding tim pabrikan. Saat ini mereka sedang dalam masa transisi penuh untuk menjadi tim pabrikan Audi secara resmi pada tahun 2026 mendatang.</item>
+    </string-array>
+    <string-array name="F1team_miniDesc">
+        <item>Tim pabrikan legendaris dengan rekor juara yang kuat. Memasuki era baru dengan pembalap muda berbakat.</item>
+        <item>Tim dominan dan juara dunia bertahan. Selalu menjadi pesaing terkuat untuk gelar Juara Dunia.</item>
+        <item>Tim paling ikonik di F1. Dengan kedatangan juara dunia Lewis Hamilton, mereka berambisi besar untuk kembali meraih gelar.</item>
+        <item>Tim yang sedang bangkit kuat, menunjukkan peningkatan performa signifikan, dan menjadi pesaing utama. Juara Konstruktor 2024.</item>
+        <item>Tim pabrikan asal Prancis yang bertujuan untuk kembali menjadi tim papan atas. Berusaha menemukan performa terbaik setelah melakukan perubahan pembalap.</item>
+        <item>Tim ambisius dengan investasi besar dan dipimpin oleh juara dunia berpengalaman, Fernando Alonso.</item>
+        <item>Tim bersejarah yang menunjukkan tanda-tanda kebangkitan. Merekrut Carlos Sainz Jr. untuk memperkuat persaingan.</item>
+        <item>Tim junior dari Red Bull, fokus pada pengembangan talenta muda untuk bersaing di papan tengah.</item>
+        <item>Tim yang mengandalkan kemitraan Ferrari, melakukan perombakan line-up pembalap dengan mempromosikan bakat muda.</item>
+        <item>Tim yang akan bertransisi menjadi tim pabrikan Audi pada 2026. Mencoba mencari konsistensi dengan susunan pembalap baru.</item>
+    </string-array>
+
+
+    <string-array name="F1team_photo">
+        <item>https://brandlogos.net/wp-content/uploads/2022/07/mercedes-amg_petronas_f1-logo_brandlogos.net_lq7eb.png</item>
+        <item>https://i.pinimg.com/564x/64/67/70/64677077ce02bb7142fa0f2eb8f86240.jpg</item>
+        <item>https://upload.wikimedia.org/wikipedia/id/thumb/c/c0/Scuderia_Ferrari_Logo.svg/250px-Scuderia_Ferrari_Logo.svg.png</item>
+        <item>https://brandlogos.net/wp-content/uploads/2022/04/mclaren_formula_1_team-logo-brandlogos.net_-300x300.png</item>
+        <item>https://media.alpinecars.com/wp-content/uploads/2024/01/2335596ed66aacf0628903515efea09e.png</item>
+        <item>https://i.pinimg.com/736x/df/7b/af/df7baf70c24cc55c14de08d0121570e6.jpg</item>
+        <item>https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logo_Williams_F1.png/1200px-Logo_Williams_F1.png</item>
+        <item>https://destinationformula1.com/wp-content/uploads/2025/03/racing-bulls.png</item>
+        <item>https://brandlogos.net/wp-content/uploads/2022/10/haas_f1_team-logo_brandlogos.net_dwxn5-512x512.png</item>
+        <item>https://crazeracewears.com/cdn/shop/collections/Stake_F1_Team_Kick_Sauber_logo.webp?v=1737225379</item>
+    </string-array>
+</resources>
+

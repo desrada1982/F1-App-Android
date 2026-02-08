@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MyFormulaOneTeam" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/f1_red</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorPrimaryVariant">@color/f1_red_dark</item>
+        <item name="colorSecondary">@color/dark_asphalt</item>
+
+        <item name="android:windowBackground">@color/white</item>
+
+        <item name="android:statusBarColor">@color/f1_red</item>
+
+        <item name="colorPrimarySurface">@color/f1_red</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+    </style>
+
+    <style name="Theme.MyFormulaOneTeam" parent="Base.Theme.MyFormulaOneTeam" />
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <style name="Base.Theme.MyFormulaOneTeam" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/f1_red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="android:windowBackground">@color/dark_asphalt</item>
+        <item name="android:statusBarColor">@color/black</item>
+    </style>
+</resources>
